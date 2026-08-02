@@ -1,0 +1,19 @@
+# --- PlatformIO ---
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# --- VS Code ---
+.vscode/
+!.vscode/extensions.json
+
+# --- ESP-IDF (Configuración local del build) ---
+sdkconfig
+sdkconfig.old
+
+# --- Archivos del Sistema Operativo ---
+.DS_Store
+Thumbs.db
+*.tmp
