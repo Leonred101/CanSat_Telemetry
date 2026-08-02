@@ -10,8 +10,8 @@
 !.vscode/extensions.json
 
 # --- ESP-IDF (Configuración local del build) ---
-sdkconfig
-sdkconfig.old
+sdkconfig.esp32doit-devkit-v1
+sdkconfig.esp32doit-devkit-v1.old
 
 # --- Archivos del Sistema Operativo ---
 .DS_Store
